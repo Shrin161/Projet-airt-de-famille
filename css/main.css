@@ -1,0 +1,312 @@
+:root {
+  --yellow: #feea0f;
+  --black: #000000;
+  --text: #333333;
+  --white: #ffffff;
+  --light-grey: #f4f4f4;
+  --anthracite: #1f2124;
+  --grey: #6b6b6b;
+  --pink: #f5b1b8;
+  --green: #3fab6d;
+  --blue: #66c4ec;
+  --purple: #4e366d;
+  --red: #eb5b5a;
+  --magenta: #a52381;
+  --familly1: "Figtree", sans-serif;
+  --familly2: "Permanent Marker", cursive;
+}
+h1 {
+  font-family: var(--familly1);
+  font-weight: 900;
+  color: var(--black);
+  size: 72px;
+  line-height: 68px;
+}
+
+.h1-ma {
+  font-family: var(--familly2);
+  font-weight: 400;
+  color: var(--black);
+  size: 64px;
+}
+
+h2 {
+  font-family: var(--familly1);
+  font-weight: 800;
+  size: 48px;
+  line-height: 52px;
+}
+
+.h2-ma {
+  font-family: var(--familly2);
+  font-weight: 400;
+  size: 40px;
+}
+
+h3 {
+  font-family: var(--familly1);
+  font-weight: 500;
+  size: 24px;
+  line-height: 30px;
+}
+
+.price {
+  font-family: var(--familly1);
+  size: 48px;
+  font-weight: 800;
+  line-height: 52px;
+}
+
+.btn {
+  font-family: var(--familly1);
+  size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+}
+
+.blackbtn {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--white);
+  background-color: var(--black);
+}
+
+.blackbtn:hover {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--black);
+  background-color: var(--yellow);
+}
+
+.blackbtn:focus {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 3px solid var(--blue);
+  color: var(--white);
+  background-color: var(--black);
+}
+
+.blackbtn:disabled {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--white);
+  background-color: var(--black);
+  opacity: 40%;
+}
+
+.yellowbtn {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--black);
+  background-color: var(--yellow);
+}
+
+.yellowbtn:hover {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--yellow);
+  background-color: var(--black);
+}
+
+.yellowbtn:focus {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 3px solid var(--blue);
+  color: var(--black);
+  background-color: var(--yellow);
+}
+
+.yellowtn:disabled {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--black);
+  background-color: var(--yellow);
+  opacity: 40%;
+}
+
+.boutlinebtn {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--black);
+  color: var(--black);
+  background-color: transparent;
+}
+
+.boutlinebtn:hover {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--black);
+  color: var(--white);
+  background-color: var(--black);
+}
+
+.boutlinebtn:focus {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 3px solid var(--blue);
+  color: var(--black);
+  background-color: transparent;
+}
+
+.boutlinebtn:disabled {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--black);
+  color: var(--black);
+  opacity: 40%;
+}
+
+.woutlinebtn {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--white);
+  color: var(--white);
+  background-color: transparent;
+}
+
+.woutlinebtn:hover {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--white);
+  color: var(--black);
+  background-color: var(--white);
+}
+
+.woutlinebtn:focus {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 3px solid var(--yellow);
+  color: var(--white);
+  background-color: transparent;
+}
+
+.woutlinebtn:disabled {
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 2px solid var(--white);
+  color: var(--white);
+  opacity: 40%;
+}
+
+.wshadowbtn {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.35);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--black);
+  background-color: var(--white);
+}
+
+.wshadowbtn:hover {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.35);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--black);
+  background-color: var(--yellow);
+}
+
+.wshadowbtn:focus {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.35);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 3px solid var(--blue);
+  color: var(--black);
+  background-color: var(--white);
+}
+
+.wshadowbtn:disabled {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.35);
+  padding: 13px 22px;
+  font-weight: 700;
+  font-family: var(--familly1);
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  border: 0px;
+  color: var(--black);
+  background-color: var(--white);
+  opacity: 40%;
+}
